@@ -9,6 +9,7 @@ const asset = (path) => `${ASSET_BASE}${path.replace(/^\//, "")}`;
 
 const HERO_IMAGE = asset("/images/2BF427D7-1DF6-43EA-95D0-531B3932FAD1.png");
 const STUDIO_IMAGE = asset("/images/IMG_5413_2_50.jpg");
+const CERTIFICATE_IMAGE = asset("/images/tbb-certificate.png");
 
 const plans = [
   {
@@ -354,25 +355,11 @@ function ThankYou() {
         </div>
 
         <div className="mt-12 grid items-center gap-10 bg-[#FBF7F2] p-6 sm:p-10 lg:grid-cols-2 lg:gap-16">
-          <div className="border border-ink/15 bg-white px-8 py-10 text-center">
-            <Logo />
-            <p className="mx-auto mt-8 max-w-xs font-serif text-4xl leading-[0.95]">
-              A year of <span className="text-bronze">strength.</span>
-            </p>
-            <div className="mx-auto mt-8 max-w-xs space-y-4 text-left text-xs uppercase tracking-[0.16em] text-stone">
-              <p className="flex items-end gap-3">
-                <span>To</span>
-                <span className="mb-1 h-px flex-1 bg-ink/20" />
-              </p>
-              <p className="flex items-end gap-3">
-                <span>From</span>
-                <span className="mb-1 h-px flex-1 bg-ink/20" />
-              </p>
-            </div>
-            <p className="mx-auto mt-8 max-w-xs text-[11px] leading-relaxed text-stone">
-              This certificate is a gift of strength training, built for ballet dancers.
-            </p>
-          </div>
+          <img
+            src={CERTIFICATE_IMAGE}
+            alt="The Barbell Ballerina gift certificate — a year of strength"
+            className="w-full"
+          />
 
           <div className="text-left">
             <p className="text-[11px] uppercase tracking-[0.22em] text-bronze">Gift certificate</p>
